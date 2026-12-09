@@ -12,6 +12,7 @@ CALL = (
 
 
 def main() -> None:
+    assert 1 <= len(CALL) <= 240, "call must fit the 240-character gate"
     output_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(output_dir, exist_ok=True)
     output_path = os.path.join(output_dir, "entry.txt")
